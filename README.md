@@ -17,7 +17,8 @@ cat /output/entry.txt
 ```
 
 The program writes the 100-character excuse line to `/output/entry.txt`
-(gate: 1–160 characters of UTF-8 text) and makes the file world-readable.
+(gate: 1–160 characters of UTF-8 text, no trailing newline) and makes the
+file world-readable (mode 0644) so the grader can collect it.
 
 ---
 
